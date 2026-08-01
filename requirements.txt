@@ -1,0 +1,9 @@
+torch
+torchvision
+pandas
+pillow
+matplotlib
+tqdm
+gradio
+opencv-python
+numpy
